@@ -1,6 +1,6 @@
 # @interop/zcap ChangeLog
 
-## 12.3.2 - TBD
+## 12.3.2 - 2026-12-14
 
 ### Changed
 
