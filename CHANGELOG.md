@@ -1,5 +1,11 @@
 # @interop/zcap ChangeLog
 
+## 12.3.2 - TBD
+
+### Changed
+
+- Update to latest data-integrity-core and related deps.
+
 ## 12.3.1 - 2026-11-23
 
 ### Fixed
